@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadê o Amor? - É o Thal3s</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="intro-screen" class="screen active">
+        <div class="intro-content">
+            <h1 class="fade-in-title">
+                Cadê o <span class="red-text">Amor</span>?
+            </h1>
+            <button id="start-button" class="shine-button">
+                Iniciar a Procura
+            </button>
+        </div>
+    </div>
+
+    <div id="main-content" class="screen">
+        <div class="posts-container"></div>
+        
+        <div class="scroll-hint">
+            Role a página para cima
+        </div>
+        
+        <div id="maze-game-section">
+            <h2>Labirinto da Verdade</h2>
+            <p>Leve o bonequinho até o coração! Use os botões abaixo.</p>
+            <canvas id="mazeCanvas" width="500" height="500"></canvas>
+            
+            <div id="controls">
+                <button id="up-button" data-dir="up">▲</button>
+                <div class="horizontal-controls">
+                    <button id="left-button" data-dir="left">◄</button>
+                    <button id="down-button" data-dir="down">▼</button>
+                    <button id="right-button" data-dir="right">►</button>
+                </div>
+            </div>
+
+            <div id="win-screen" style="display: none;">
+                <h3 class="win-message">Encontrado!</h3>
+                <button id="discover-truth-button" class="animated-button">
+                    Descubra a Realidade
+                    <div class="particles"></div>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div id="particle-emitter"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
